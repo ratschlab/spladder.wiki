@@ -65,3 +65,6 @@ genes_graph_conf3.NMD_WT2.tiny.pickle
 genes_graph_conf3.merge_graphs.count.pickle
 genes_graph_conf3.merge_graphs.pickle
 ```
+As you can see, the files for our lower confidence level have just been added to the result directory without changing any of the previous files.
+
+Now we are ready to [[detect alternative events | Tutorial Event Detection]] from the splicing graphs that we just generated.
