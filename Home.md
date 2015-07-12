@@ -5,7 +5,7 @@ This wiki will hopefully accumulate more and more content over time. If you have
 
 All information in this wiki refer to the [python version][python] of SplAdder as this is where future developments will take place. However, most of the content should also apply to the [Matlab version][matlab] and both versions produce identical results for now. Note, that the results of Matlab version and python version can not be used interchangeably when using hdf5 files, as python and matlab store matrices in an order transposed to each other.
 
-As a general principle, SplAdder will identify a current project by output directory (set via option ```-o <dirname>```). Inside ```<dirname>``` SplAdder will built up an internal structure that is assumed to stay unchanged. This will guarantee that a SplAdder computation can be restarted if interrupted at any point without loosing intermediate results. Further, downstream analyses such as visualizations will use this structure to collect all the information they need about the SplAdder run. So please do not alter the structure in the SplAdder output directory. 
+As a general principle, SplAdder will identify a current project by output directory (set via option ```-o <dirname>```). Inside ```<dirname>``` SplAdder will generate an internal structure that is assumed to stay unchanged. This will guarantee that a SplAdder computation can be restarted if interrupted at any point without loosing intermediate results. Further, downstream analyses such as visualizations will use this structure to collect all the information they need about the SplAdder run. So please do not alter the structure in the SplAdder output directory. 
 
 ## The SplAdder Pipeline
 
