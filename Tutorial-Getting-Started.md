@@ -29,7 +29,7 @@ Chr1    TAIR10  exon    7616028 7616107 .       +       .       Parent=AT1G21690
 Chr1    TAIR10  CDS     7616028 7616107 .       +       0       Parent=AT1G21690.1,AT1G21690.1-Protein;
 ```
 
-Now you should be ready to proceed to the next step and [augment the annotation | Tutorial Augment Annotation].
+Now you should be ready to proceed to the next step and [[augment the annotation | Tutorial Augment Annotation]].
 
 [readme]: https://github.com/ratschlab/spladder/blob/master/README.md
 [gff]: http://genome.ucsc.edu/FAQ/FAQformat.html#format3
