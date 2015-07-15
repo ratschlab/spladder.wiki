@@ -16,7 +16,7 @@ All of these ingredients come with the SplAdder example data or we have already 
 $> python spladder.py -a examples/TAIR10_GFF3_genes.tiny.gff \
                       -b examples/NMD_WT1.tiny.bam,examples/NMD_WT2.tiny.bam,examples/NMD_DBL1.tiny.bam,examples/NMD_DBL2.tiny.bam \
                       -o tutorial \
-                      -T no
+                      -T n
 ```
 That could all be written into one line but we have broken it up here for improved readability. Note, that we took annotation and alignment files from the provided example data. Further, when using multiple alignment files, as in our example, we need to separate them with commas without spaces in between them. Finally, we use the option ```-T no``` here switch off the default behavior of automatically performing phase 2 (extraction of alternative splicing events). We do this, so we can inspect the result directory step by step.
 
