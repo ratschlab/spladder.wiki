@@ -4,8 +4,8 @@
 SplAdder accepts two different formats for annotation files: GTF and GFF. It will automatically detect the format from the file name ending, so please make sure that your annotation ends with either ```gtf``` or ```gff```.
 Most sources for genome annotation provide their files in one of these two formats. If you would like to generate your own annotation files, please follow the respective specifications:
 
-GTF: [ensembl][gtf]
-GFF: [broad][gff3a], [ucsc][gff3b]
+* GTF: [ensembl][gtf]
+* GFF: [broad][gff3a], [ucsc][gff3b]
 
 ### Alignment Files
 All alignment file are expected to be in BAM format following the [SAM format specification][sam].
@@ -13,7 +13,7 @@ All alignment file are expected to be in BAM format following the [SAM format sp
 ## Output Formats
 SplAdder produces a variety of different output files. Here we will mainly discuss files that are aimed at the user and omit intermediate files that mainly necessary for internal processes of SplAdder. Most of the latter will be stored in the ```spladder``` subdirectory in the output directory.
 
-After completing a SplAdder run (for instance by following along the [[Tutorial | | Tutorial-Getting-Started]]), you will find several different output files in the output directory. Following we will describe each file type.
+After completing a SplAdder run (for instance by following along the [[Tutorial | Tutorial-Getting-Started]]), you will find several different output files in the output directory. Following we will describe each file type.
 
 ### Annotation files in GFF3 format
 These files have the general pattern ```merge_graphs_<event_type>_C<confidence_level>.confirmed.gff3``` and contain the events that have been detected by SplAdder. Each event is shown as a mini gene consisting of two different isoforms. If instance an exon skip would be described as:
