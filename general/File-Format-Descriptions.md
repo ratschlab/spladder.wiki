@@ -1,9 +1,22 @@
+## Input Formats
+
+### Annotation Files
+SplAdder accepts two different formats for annotation files: GTF and GFF. It will automatically detect the format from the file name ending, so please make sure that your annotation ends with either ```gtf``` or ```gff```.
+Most sources for genome annotation provide their files in one of these two formats. If you would like to generate your own annotation files, please follow the respective specifications:
+
+GTF: [ensembl][gtf]
+GFF: [broad][gff3a], [ucsc][gff3b]
+
+### Alignment Files
+All alignment file are expected to be in BAM format following the [SAM format specification][sam].
+
+## Output Formats
 SplAdder produces a variety of different output files. Here we will mainly discuss files that are aimed at the user and omit intermediate files that mainly necessary for internal processes of SplAdder. Most of the latter will be stored in the ```spladder``` subdirectory in the output directory.
 
 After completing a SplAdder run (for instance by following along the [[Tutorial | | Tutorial-Getting-Started]]), you will find several different output files in the output directory. Following we will describe each file type.
 
-## Annotation files in GFF3 format
-These files have the general pattern ```merge_graphs_<event_type>_C<confidence_level>.confirmed.gff3`` and contain the events that have been detected by SplAdder. Each event is shown as a mini gene consisting of two different isoforms. If instance an exon skip would be described as:
+### Annotation files in GFF3 format
+These files have the general pattern ```merge_graphs_<event_type>_C<confidence_level>.confirmed.gff3``` and contain the events that have been detected by SplAdder. Each event is shown as a mini gene consisting of two different isoforms. If instance an exon skip would be described as:
 ```
 ##gff-version 3
 Chr1    exon_skip       gene    7616027 7616726 .       +       .       ID=exon_skip.1;GeneName="AT1G21690"
@@ -17,7 +30,7 @@ Chr1    exon_skip       exon    7616603 7616726 .       +       .       Parent=e
 ```
 For a definition of the different columns, please refer to one of the available GFF3 specifications [here][gff3a] or [here][gff3b]. This file will allow you to display the events in a genome viewer such as [UCSC Genome Browser][ucsc], [IGV][igv] or [GBrowse][gbrowse].
 
-## Event files in HDF5 format
+### Event files in HDF5 format
 The event files contain all relevant event information and are stored in the hierarchical data format [HDF5][hdf5], allowing for efficient query, addition of data and interoperability between different platforms and languages.
 You can easily peek into the content of a hdf5 file:
 ```
@@ -101,7 +114,7 @@ The event hdf5 is structured as follows:
 
 The naming of all these fields could be much more systematic but is currently kept the way it is to not break compatibility with existing analysis pipelines. On a long term we plan to describe the events and their counts in a more systematic way.
 
-## Event files in TXT format
+### Event files in TXT format
 
 Event files in txt format contain essentially the same information as the HDF5 files in a tab delimited column format with one line per event and the following entries per line:
 ```
@@ -119,14 +132,16 @@ Event files in txt format contain essentially the same information as the HDF5 f
     ...
 ```
 
-## Files in PICKLE format
+### Files in PICKLE format
 
 These files are for internal usage only and can be ignored. They will likely be moved into the ```spladder``` directory in the near future.
         
 
 [gff3a]: http://www.broadinstitute.org/annotation/argo/help/gff3.html
 [gff3b]: http://genome.ucsc.edu/FAQ/FAQformat.html#format3
+[gtf]: http://www.ensembl.org/info/website/upload/gff.html
 [igv]: http://www.broadinstitute.org/igv/
 [ucsc]: https://genome.ucsc.edu/
 [gbrowse]: http://gmod.org/wiki/GBrowse
+[sam]: https://samtools.github.io/hts-specs/SAMv1.pdf
 [hdf5]: https://www.hdfgroup.org/HDF5/
