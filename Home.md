@@ -17,6 +17,13 @@ SplAdder can be divided into three major parts:
 
 Each of these three phases requires the previous phases to be completed. Details about each phase are described on the respective wiki pages linked in the list above.
 
+### General Information
+
+There is a bunch of topics regarding different aspects of the SplAdder pipeline that are not specific to the phases described above but apply generally to a SplAdder run.
+
+* [[File Format Descriptions]] - In-depth description or links to external sources for file formats used for input and output.
+* [[Manual]] - Command line reference discussing the single parameters and their meaning.
+
 ## SplAdder Tutorial
 
 The tutorial pages are small walk-through examples on how to apply SplAdder in some typical use cases. If tutorials built upon each other this is reflected in their numbering. Roman numbers identify independent tutorials whereas letters show an ordering amongst tutorials having the same number.

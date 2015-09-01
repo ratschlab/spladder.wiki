@@ -33,7 +33,7 @@ spladder
 For each event type (per default these are exon skips, intron retentions and alternative 3'/5' splice site usage) a set of result files has been created. Again, the files ending in *.pickle contain internal information and should not concern us any further. All detected events have been quantified their quantification values are provided in HDF5 format. In addition to that you see that some event types have additional files containing the label ```confirmed```. SplAdder uses the provided RNA-Seq data to verify each event in each sample. An event will be labeled as confirmed, if either of its two isoforms was supported by read data in at least one of the given samples. Note, that this does not necessarily mean that both isoforms of the event have been confirmed in the same sample. 
 
 For all confirmed events, SplAdder generates three additional output files. Again a *.pickle file which we ignore, as well as an annotation file in GFF3 format that contains the event structure for each event and a tab delimited plain text file that contains the quantification information for each confirmed event in each sample. This information is also provided in the HDF5 file, where field ```conf_idx``` identifies the events that have been confirmed.
-For further details on content and structure of the output files, please refer to the wiki page on [[output file formats | Output File Formats]].
+For further details on content and structure of the output files, please refer to the wiki page on [[file formats | File Format Descriptions]].
 
 If you are only interested in one (or a subset) of the event types, you can use the option ```-t```. For example, ```-t exon_skip,intron_retention``` would only detect and quantify exon skip and intron retention events.
 
