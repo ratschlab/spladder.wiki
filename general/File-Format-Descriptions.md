@@ -8,7 +8,10 @@ Most sources for genome annotation provide their files in one of these two forma
 * GFF: [broad][gff3a], [ucsc][gff3b]
 
 ### Alignment Files
-All alignment file are expected to be in BAM format following the [SAM format specification][sam].
+All alignment file are expected to be in BAM format, following the [SAM format specification][sam]. We have successfully tested SplAdder with the following aligners:
+* [STAR][star]
+* [PALMapper][palmapper]
+* [TopHat][tophat]
 
 ## Output Formats
 SplAdder produces a variety of different output files. Here we will mainly discuss files that are aimed at the user and omit intermediate files that mainly necessary for internal processes of SplAdder. Most of the latter will be stored in the ```spladder``` subdirectory in the output directory.
@@ -68,7 +71,7 @@ The event hdf5 is structured as follows:
         * **exon_const_cov**: mean coverage of the remaining exonic segments in the event
         * **intron1_conf**: number of spliced alignments spanning the longer intron
         * **intron2_conf**: number of spliced alignments spanning the shorter intron
-    * features exon_skip:
+    * **features exon_skip**:
         * **valid**: contains a 1 if the event is valid and 0 otherwise
         * **exon_cov**: mean coverage of the cassette exon
         * **exon_pre_cov**: mean coverage of the left flanking exon (in genomic coordinates, ignoring strand)
@@ -76,7 +79,7 @@ The event hdf5 is structured as follows:
         * **exon_pre_exon_conf**: number of spliced alignments spanning from left flanking to cassette exon
         * **exon_exon_aft_conf**: number of spliced alignments spanning from cassette to right flanking exon
         * **exon_pre_exon_aft_conf**: number of spliced alignments spanning from left flanking to right flanking exon
-    * features intron_retention:
+    * **features intron_retention**:
         * **valid**: contains a 1 if the event is valid and 0 otherwise
         * **intron_cov**: mean coverage of the retained intron
         * **exon1_cov**: mean coverage of the left flanking exon (in genomic coordinates, ignoring strand)
@@ -146,3 +149,6 @@ These files are for internal usage only and can be ignored. They will likely be 
 [gbrowse]: http://gmod.org/wiki/GBrowse
 [sam]: https://samtools.github.io/hts-specs/SAMv1.pdf
 [hdf5]: https://www.hdfgroup.org/HDF5/
+[star]: https://github.com/alexdobin/STAR
+[palmapper]: http://www.raetschlab.org/suppl/palmapper/genomemapper-qpalma
+[tophat]: https://ccb.jhu.edu/software/tophat/index.shtml
